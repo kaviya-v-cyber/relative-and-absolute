@@ -1,0 +1,73 @@
+.task1{
+    position: relative;
+    width: 700px;
+    height: 700px;
+    border: 2px solid blue;
+}
+.task{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    border: 2px solid red;
+}
+.sqr{
+    height: 100px;
+    width: 100px;
+}
+.task2{
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    border: 2px solid red;
+}
+.task3{
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    border: 2px solid red;
+}
+.task4{
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    border: 2px solid red;
+}  
+.task5{
+    position: absolute;
+    top: 0px;
+    right: 320px;
+    border: 3px solid green;
+    border-radius: 50%;
+    padding: 40px;
+}
+    
+.task6{
+    position: absolute;
+    top: 320px;
+    left: 0px;
+    border: 3px solid green;
+    border-radius: 50%;
+    padding: 40px;
+}
+.task7{ 
+    position: absolute;
+    bottom: 0px;
+    right: 320px;
+    border: 3px solid green;
+    border-radius: 50%;
+    padding: 40px;
+}
+.task8{
+     position: absolute;
+    top: 320px;
+    right: 0px;
+    border: 3px solid green;
+    border-radius: 50%;
+    padding: 40px;
+}
+.task9{
+    position: absolute;
+    top: 350px;
+    left: 320px;
+    text-align: center;
+}
